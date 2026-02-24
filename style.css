@@ -1,0 +1,85 @@
+css
+body{
+    margin: 0;
+    padding:0;
+    height: auto;
+    display:grid;
+    justify-content:center;
+    place-items: center;
+    background: #d62626;
+}
+
+.container{
+    border:none;
+    border-radius:15px;
+    background-color:aquamarine;
+    min-height: 250px;
+    width:250px;
+    box-shadow:4px 5px 6px rgb(224, 152, 164);
+    border: #b9b7bb solid 4px;
+}
+
+.header{
+    text-align: center;
+    padding: 10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height: 10vh;
+    font-size: 20px;
+    font-weight: bold;
+    font-family:sans-serif;
+    color: #6a5acd;
+    border-bottom: #d8b4f8 solid 4px;
+}
+
+.addtask{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-family: Segoe Print;
+}
+
+#input{
+    padding:1px;
+    border:1px solid #461472;
+  }
+  button:hover{
+    background-color: #d8b4f8;
+    color:rgb(170, 54, 54);
+    cursor: pointer;
+    box-shadow: 2px 2px 4px #9fce62;
+  }
+
+  button{
+    background-color: rgb(153, 41, 153);
+    color:white;
+    padding: 3px;
+    border:oldlace solid 1px;
+    border-radius: 4px;
+    
+  }
+
+  ul{
+    padding: 10px;
+  }
+  li{
+    display:flex;
+    justify-content: space-between;
+    border:#d2e4b1 solid 2px;
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #df469a;
+    color: white;
+    font-family: Segoe Print;
+    margin-bottom: 7px;
+
+  }
+
+  .completed{
+text-decoration: line-through;
+opacity: 0.6;
+
+  }
